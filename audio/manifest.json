@@ -1,0 +1,30 @@
+{
+ "sfx": [
+  "write1",
+  "write2",
+  "write3",
+  "select1",
+  "select2",
+  "note1",
+  "note2",
+  "clear1",
+  "clear2",
+  "run1",
+  "run2",
+  "repeat1",
+  "refuse1",
+  "stuck1",
+  "win",
+  "undo1",
+  "undo2",
+  "restart1",
+  "hint1",
+  "star",
+  "coin1",
+  "tap1",
+  "tap2",
+  "open"
+ ],
+ "music": "music",
+ "music_s": 116.81
+}
